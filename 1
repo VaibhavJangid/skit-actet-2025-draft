@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ACTET-2025 | International Conference on Advanced Computing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;family=Roboto:wght@400;500&amp;display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+            color: #334155; /* Darker text for readability */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .accent-color {
+            color: #2563eb; /* Professional Blue */
+        }
+        .accent-bg {
+            background-color: #2563eb;
+        }
+        .light-slate {
+            color: #1e293b; /* Dark text */
+        }
+        .slate {
+            color: #64748b; /* Medium gray text */
+        }
+        .card-bg {
+             background-color: #ffffff; /* White cards */
+             border: 1px solid #e2e8f0;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #ffffff;
+            border: 3px solid #2563eb;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 transition-all duration-300 border-b border-slate-200">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-900">ACTET<span class="accent-color">-2025</span></a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#about" class="slate hover:accent-color transition-colors duration-300">About</a>
+                <a href="#dates" class="slate hover:accent-color transition-colors duration-300">Dates</a>
+                <a href="#speakers" class="slate hover:accent-color transition-colors duration-300">Speakers</a>
+                <a href="#gallery" class="slate hover:accent-color transition-colors duration-300">Gallery</a>
+                <a href="#venue" class="slate hover:accent-color transition-colors duration-300">Venue</a>
+                <a href="https://actet.skit.ac.in/" target="_blank" class="accent-color border border-accent-color rounded-md px-4 py-2 text-sm font-medium hover:bg-accent-color hover:text-white transition-all duration-300">Original Site</a>
+            </div>
+             <div class="md:hidden">
+                <button id="menu-btn" class="text-slate-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+            <a href="#about" class="block py-2 px-4 text-sm slate hover:accent-color">About</a>
+            <a href="#dates" class="block py-2 px-4 text-sm slate hover:accent-color">Dates</a>
+            <a href="#speakers" class="block py-2 px-4 text-sm slate hover:accent-color">Speakers</a>
+            <a href="#gallery" class="block py-2 px-4 text-sm slate hover:accent-color">Gallery</a>
+            <a href="#venue" class="block py-2 px-4 text-sm slate hover:accent-color">Venue</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center py-20 px-4">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 leading-tight mb-4">
+                    Shaping the Future of <span class="accent-color">Engineering &amp; Technology</span>
+                </h1>
+                <p class="text-lg md:text-xl slate mb-6">
+                    AICTE Sponsored 2nd International Conference on Advanced Computing Techniques in Engineering &amp; Technology (ACTET-2025)
+                </p>
+                <div class="flex items-center justify-center space-x-4 text-lg light-slate mb-8">
+                    <span><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block mr-2 accent-color" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd" /></svg>Feb 12-13, 2025</span>
+                    <span><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block mr-2 accent-color" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" /></svg>SKIT, Jaipur, India</span>
+                </div>
+                
+                <!-- Countdown Timer -->
+                <div id="countdown" class="grid grid-cols-4 gap-4 max-w-md mx-auto mb-8 text-slate-900">
+                    <div class="card-bg p-4 rounded-lg"><div id="days" class="text-4xl font-bold accent-color">0</div><div class="text-sm slate">Days</div></div>
+                    <div class="card-bg p-4 rounded-lg"><div id="hours" class="text-4xl font-bold accent-color">0</div><div class="text-sm slate">Hours</div></div>
+                    <div class="card-bg p-4 rounded-lg"><div id="minutes" class="text-4xl font-bold accent-color">0</div><div class="text-sm slate">Minutes</div></div>
+                    <div class="card-bg p-4 rounded-lg"><div id="seconds" class="text-4xl font-bold accent-color">0</div><div class="text-sm slate">Seconds</div></div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="w-full sm:w-auto accent-bg text-white font-bold py-3 px-8 rounded-md hover:opacity-90 transition-all duration-300">Submit Your Paper</a>
+                    <button id="register-btn" class="w-full sm:w-auto accent-color border border-accent-color font-bold py-3 px-8 rounded-md hover:bg-accent-color hover:text-white transition-all duration-300">Register Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 px-4 container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">About The Conference</h2>
+                <p class="mt-4 max-w-3xl mx-auto slate">ACTET-2025 provides a premier platform for academics and industry professionals to discuss the latest advancements in scientific computing, focusing on empowering smart systems.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-bg p-8 rounded-lg text-center">
+                    <div class="accent-bg inline-block p-4 rounded-full mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10m16-10v10M8 7v10m4-10v10m4-10v10M4 7h16" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold light-slate mb-2">Big Data</h3>
+                    <p class="slate">Explore strategies for managing and analyzing massive datasets to drive innovation in engineering and technology.</p>
+                </div>
+                <div class="card-bg p-8 rounded-lg text-center">
+                    <div class="accent-bg inline-block p-4 rounded-full mb-4">
+                       <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" viewBox="0 0 20 20" fill="currentColor"><path d="M11 17a1 1 0 001.447.894l4-2A1 1 0 0017 15V5a1 1 0 00-1.447-.894l-4 2A1 1 0 0011 7v10zM4 17a1 1 0 001.447.894l4-2A1 1 0 0010 15V5a1 1 0 00-1.447-.894l-4 2A1 1 0 004 7v10z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold light-slate mb-2">Machine Learning</h3>
+                    <p class="slate">Dive into cutting-edge ML models and algorithms that are building smarter, more autonomous systems.</p>
+                </div>
+                <div class="card-bg p-8 rounded-lg text-center">
+                    <div class="accent-bg inline-block p-4 rounded-full mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold light-slate mb-2">Optimization Strategies</h3>
+                    <p class="slate">Discuss novel optimization techniques that enhance performance, efficiency, and scalability across various domains.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Important Dates Section -->
+        <section id="dates" class="py-20 px-4 bg-white">
+            <div class="container mx-auto max-w-3xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Important Dates</h2>
+                    <p class="mt-4 slate">Stay on track with these key deadlines.</p>
+                </div>
+                <div class="relative border-l-2 border-slate-200 ml-5">
+                    <!-- Timeline Item -->
+                    <div class="timeline-item mb-12 pl-12 relative">
+                        <h3 class="text-xl font-bold accent-color">Paper Submission Deadline</h3>
+                        <time class="text-sm slate">October 30, 2024</time>
+                        <p class="mt-2 light-slate">Final day to submit your research papers for review.</p>
+                    </div>
+                     <!-- Timeline Item -->
+                    <div class="timeline-item mb-12 pl-12 relative">
+                        <h3 class="text-xl font-bold accent-color">Review Notification</h3>
+                        <time class="text-sm slate">December 15, 2024</time>
+                        <p class="mt-2 light-slate">Authors will be notified of acceptance or rejection.</p>
+                    </div>
+                    <!-- Timeline Item -->
+                    <div class="timeline-item mb-12 pl-12 relative">
+                        <h3 class="text-xl font-bold accent-color">Camera-Ready Submission</h3>
+                        <time class="text-sm slate">January 15, 2025</time>
+                        <p class="mt-2 light-slate">Submission of the final, revised version of accepted papers.</p>
+                    </div>
+                    <!-- Timeline Item -->
+                    <div class="timeline-item pl-12 relative">
+                        <h3 class="text-xl font-bold accent-color">Conference Dates</h3>
+                        <time class="text-sm slate">February 12-13, 2025</time>
+                        <p class="mt-2 light-slate">Join us for two days of insightful sessions and networking.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Keynote Speakers Section -->
+        <section id="speakers" class="py-20 px-4 container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Keynote Speakers</h2>
+                <p class="mt-4 max-w-3xl mx-auto slate">Learn from leading experts and visionaries in the field of advanced computing.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Speaker Card -->
+                <div class="card-bg rounded-lg p-6 text-center">
+                    <img class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-slate-200" src="https://placehold.co/200x200/e2e8f0/64748b?text=TBA" alt="Speaker 1" />
+                    <h3 class="text-xl font-bold light-slate">Dr. Evelyn Reed</h3>
+                    <p class="accent-color text-sm mb-2">Professor, AI &amp; Robotics</p>
+                    <p class="slate text-sm">Pioneering researcher in neural networks and autonomous systems.</p>
+                </div>
+                <!-- Speaker Card -->
+                <div class="card-bg rounded-lg p-6 text-center">
+                    <img class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-slate-200" src="https://placehold.co/200x200/e2e8f0/64748b?text=TBA" alt="Speaker 2" />
+                    <h3 class="text-xl font-bold light-slate">Mr. Kenji Tanaka</h3>
+                    <p class="accent-color text-sm mb-2">Chief Data Scientist, Futura Corp</p>
+                    <p class="slate text-sm">Expert in large-scale data architecture and predictive analytics.</p>
+                </div>
+                <!-- Speaker Card -->
+                <div class="card-bg rounded-lg p-6 text-center">
+                    <img class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-slate-200" src="https://placehold.co/200x200/e2e8f0/64748b?text=TBA" alt="Speaker 3" />
+                    <h3 class="text-xl font-bold light-slate">Dr. Ananya Sharma</h3>
+                    <p class="accent-color text-sm mb-2">Head of Optimization, QuantumLeap</p>
+                    <p class="slate text-sm">Leading innovations in quantum-inspired optimization algorithms.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Image Gallery Section -->
+        <section id="gallery" class="py-20 px-4">
+            <div class="container mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Glimpses from Past Conferences</h2>
+                    <p class="mt-4 max-w-3xl mx-auto slate">A look back at the vibrant discussions, presentations, and networking from previous events.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="https://actet.skit.ac.in/images/gallery/4.JPG" alt="Conference glimpse 1" class="rounded-lg shadow-md w-full h-full object-cover" />
+                    <img src="https://actet.skit.ac.in/images/gallery/5.JPG" alt="Conference glimpse 2" class="rounded-lg shadow-md w-full h-full object-cover" />
+                    <img src="https://actet.skit.ac.in/images/gallery/10.JPG" alt="Conference glimpse 3" class="rounded-lg shadow-md w-full h-full object-cover" />
+                    <img src="https://actet.skit.ac.in/images/gallery/12.JPG" alt="Conference glimpse 4" class="rounded-lg shadow-md w-full h-full object-cover" />
+                    <img src="https://actet.skit.ac.in/images/gallery/15.JPG" alt="Conference glimpse 5" class="rounded-lg shadow-md w-full h-full object-cover" />
+                    <img src="https://actet.skit.ac.in/images/gallery/20.JPG" alt="Conference glimpse 6" class="rounded-lg shadow-md w-full h-full object-cover" />
+                    <img src="https://actet.skit.ac.in/images/gallery/25.JPG" alt="Conference glimpse 7" class="rounded-lg shadow-md w-full h-full object-cover" />
+                    <img src="https://actet.skit.ac.in/images/gallery/30.JPG" alt="Conference glimpse 8" class="rounded-lg shadow-md w-full h-full object-cover" />
+                </div>
+            </div>
+        </section>
+        
+        <!-- Venue Section -->
+        <section id="venue" class="py-20 px-4 bg-slate-50">
+            <div class="container mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Conference Venue</h2>
+                     <p class="mt-4 max-w-3xl mx-auto slate">Swami Keshvanand Institute of Technology, Management &amp; Gramothan (SKIT), Jaipur</p>
+                </div>
+                <div class="grid lg:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <img src="https://images.shiksha.com/mediadata/images/1554712286phpe8AibS.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/112240/8892b0?text=SKIT+Campus';" alt="SKIT Jaipur Campus" class="rounded-lg shadow-xl w-full h-auto object-cover" />
+                    </div>
+                    <div>
+                         <div class="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden shadow-xl">
+                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.200155099354!2d75.86352931504386!3d26.82255518314781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396dc8254b93e4f1%3A0xf1c57d910263a9b8!2sSKIT%20CAMPUS!5e0!3m2!1sen!2sin!4v1663485000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Registration Modal -->
+    <div id="registration-modal" class="fixed inset-0 z-50 hidden bg-black bg-opacity-50 flex items-center justify-center p-4 transition-opacity duration-300 opacity-0">
+        <div class="bg-white rounded-lg shadow-xl p-6 md:p-8 max-w-3xl w-full transform transition-transform duration-300 scale-95">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-slate-900">Conference Registration Fee</h2>
+                <button id="close-modal" class="text-3xl text-slate-400 hover:text-slate-800 transition-colors">&times;</button>
+            </div>
+            <!-- Registration Table -->
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-slate-200">
+                    <thead class="bg-slate-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Category</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider hidden sm:table-cell">Mode of Attending</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Non SCRS Member</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">SCRS Member</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-slate-200">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Students/Research Scholars</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 hidden sm:table-cell">Online/Offline</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 5,500/-</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 4400/-</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Academicians</td>
+                             <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 hidden sm:table-cell">Online/Offline</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 6,500/-</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 5200/-</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Industry Participants</td>
+                             <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 hidden sm:table-cell">Online/Offline</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 7500/-</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 6000/-</td>
+                        </tr>
+                         <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Non-Authors Participant</td>
+                             <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 hidden sm:table-cell">Online/Offline</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 2,000/-</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">₹ 1600/-</td>
+                        </tr>
+                         <tr class="bg-slate-50">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Foreign delegates (All Categories)</td>
+                             <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 hidden sm:table-cell">Online/Offline</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">$ (USD) 80</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500">$ (USD) 66</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+             <div class="mt-6 text-right">
+                <button class="accent-bg text-white font-bold py-2 px-6 rounded-md hover:opacity-90 transition-all duration-300">Proceed to Payment</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="py-10 px-4">
+        <div class="container mx-auto text-center">
+            <div class="flex justify-center items-center space-x-8 mb-6">
+                <div>
+                    <p class="font-semibold light-slate">Organized by:</p>
+                    <img src="https://www.skit.ac.in/images/logo.png" alt="SKIT Logo" class="h-12 mt-2 mx-auto"  onerror="this.onerror=null;this.src='https://placehold.co/150x50/0a192f/ccd6f6?text=SKIT+Logo';" />
+                </div>
+                 <div>
+                    <p class="font-semibold light-slate">Sponsored by:</p>
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/All_India_Council_for_Technical_Education_logo.png/220px-All_India_Council_for_Technical_Education_logo.png" alt="AICTE Logo" class="h-12 mt-2 bg-white p-1 rounded mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/150x50/ffffff/0a192f?text=AICTE+Logo';" />
+                </div>
+            </div>
+            <p class="slate text-sm">&copy; 2025 ACTET Conference. All Rights Reserved. Redesigned for modern demonstration.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Countdown Timer
+        const countdownElement = document.getElementById('countdown');
+        if(countdownElement) {
+            const countdownDate = new Date("Feb 12, 2025 09:00:00").getTime();
+
+            const updateCountdown = setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countdownDate - now;
+
+                if (distance < 0) {
+                    clearInterval(updateCountdown);
+                    countdownElement.innerHTML = "<div class='col-span-4 text-center text-2xl font-bold accent-color'>The Conference has started!</div>";
+                    return;
+                }
+                
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = days;
+                document.getElementById('hours').innerText = hours;
+                document.getElementById('minutes').innerText = minutes;
+                document.getElementById('seconds').innerText = seconds;
+
+            }, 1000);
+        }
+
+        // --- Registration Modal ---
+        const registerBtn = document.getElementById('register-btn');
+        const modal = document.getElementById('registration-modal');
+        const modalContent = modal.querySelector('div');
+        const closeModalBtn = document.getElementById('close-modal');
+
+        const openModal = () => {
+            modal.classList.remove('hidden');
+            setTimeout(() => { // Allow display change to register before starting transition
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+            }, 10);
+        };
+
+        const closeModal = () => {
+            modal.classList.add('opacity-0');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => { // Wait for transition to finish before hiding
+                 modal.classList.add('hidden');
+            }, 300);
+        };
+        
+        registerBtn.addEventListener('click', openModal);
+        closeModalBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
+
